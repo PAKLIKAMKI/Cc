@@ -2,7 +2,7 @@ import requests
 import telebot
 from telebot import types
 from gatet import Tele 
-token = '7776333094:AAFj-efgdnUYtf2Yb4Pa70Q0voecc5g1rsU'
+token = '8612789508:AAEjM6eEE-l847UvpklOJtv-oXaC4-B3JS8'
 bot=telebot.TeleBot(token,parse_mode="HTML")
 
 @bot.message_handler(commands=["start"])
